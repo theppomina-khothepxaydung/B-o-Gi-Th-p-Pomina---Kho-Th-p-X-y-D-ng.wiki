@@ -31,7 +31,7 @@ Tư vấn:
 
 –Giá hàng có thể giảm từng ngày hoặc theo số lượng đơn hàng mà quý khách đặt nên quý khách vui lòng gọi tới PKD để có báo giá mới nhất.
 
-Thông tin liên hệ: 
+Thông tin liên hệ:
 Hotline: 0911.244.288
 Email:    khothepxaydung@gmail.com
 Website: khothepxaydung.com
