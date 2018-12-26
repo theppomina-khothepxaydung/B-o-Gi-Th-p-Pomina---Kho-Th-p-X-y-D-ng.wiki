@@ -2,11 +2,15 @@ Thép Việt Nhật có mấy loại?
 
 Bạn biết không? Để có tên tuổi cũng như lòng tin từ phía khách hàng thì thép Việt Nhật cũng đã phải trải qua một quãng đường dài xây dựng và phát triển không ngừng. Ngày nay thì thương hiệu thép Việt Nhật đã là một trong những sự chọn lựa của rất nhiều nhà thầu, nhà đầu tư để xây dựng lên công trình tầm cỡ, bề thế, bền vững với thời gian. Thép Việt Nhật có mấy loại? cũng là một thắc mắc lớn của người tiêu dùng để có thể sử dụng tối đa hiệu quả của các hạng mục thép trong xây dựng. Bài viết hôm nay sẽ trả lời cho quý khách hàng và bạn đọc các băn khoăn trên.
 
+![Báo giá thép Việt Nhật](https://khothepxaydung.com/wp-content/uploads/2018/09/baogiathepvietnhat01.png)
+
 [Báo giá thép Việt Nhật](https://khothepxaydung.com/bao-gia/bao-gia-thep-viet-nhat/)
 
 Thép Việt Nhật có mấy loại?
 
 Để đáp ứng được nhu cầu của người sử dụng cũng như trong xây dựng các công trình kiến trúc thì thép Việt Nhật không ngừng nâng cao về chất lượng mà còn tập trung đa dạng mẫu mã, kiểu dáng thép cho phù hợp. Hiện nay, thép Việt Nhật có hai loại thép chính đó là thép vằn và thép cuộn. Bạn đã biết gì về hai loại thép này? 
+
+
 
 Thép vằn Việt Nhật
 
